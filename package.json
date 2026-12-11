@@ -12,6 +12,18 @@
   "bugs": {
     "url": "https://github.com/ArdaKemal/cli-mux/issues"
   },
+  "keywords": [
+    "claude-code",
+    "codex",
+    "opencode",
+    "cli",
+    "agent",
+    "ai",
+    "installer",
+    "login",
+    "setup",
+    "process"
+  ],
   "type": "module",
   "exports": {
     ".": {
